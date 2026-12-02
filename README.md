@@ -7,7 +7,7 @@
 
 ## RheoBoard
 
-<a href="docs/img/home-versions.png?v=dd5ae6e24419"><img src="docs/img/home-versions.png?v=dd5ae6e24419" alt="RheoBoard"></a>
+<a href="docs/img/home-versions.png?v=4dca4a7eab78"><img src="docs/img/home-versions.png?v=4dca4a7eab78" alt="RheoBoardOTS panel, enclosure concept, RheoBoard v2 PCB with two pumps, and RheoPipette"></a>
 
 RheoBoard is open hardware for pneumatic retraction-extrusion measurements. On command, it runs a REP (retraction-extrusion pulse) and streams the pressure trace.
 
