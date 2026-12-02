@@ -4,6 +4,8 @@
 
 The assembled and tested v2 board is marked `RheoBoard_V2`. Open the [v2 project in Altium Designer](RheoBoard_v2/Altium/RheoBoard_v2.PrjPcb).
 
+<img src="../docs/img/rheoboard-v2-perspective.png" width="560" alt="Angled view of the RheoBoard v2 PCB with both pumps and the two white valve connectors">
+
 [PCB layout](RheoBoard_v2/Altium/RheoBoard_v2.PcbDoc) · [Main schematic](RheoBoard_v2/Altium/MAIN.SchDoc) · [Power schematic](RheoBoard_v2/Altium/POWER.SchDoc) · [Parts library](RheoBoard_v2/Altium/RheoBoard_v2.IntLib) · [v2 file index](RheoBoard_v2/README.md)
 
 [Complete v2 project ZIP](RheoBoard_v2/RheoBoard_v2-Altium.zip) · [Purchasing BOM (Excel)](RheoBoard_v2/BOM/BOM_RheoBoard_v2.xlsx) · [Gerbers, NC drills and board views](RheoBoard_v2/README.md#bare-board-artwork) · [STEP model and preview](RheoBoard_v2/README.md#3d-model)
@@ -27,9 +29,7 @@ All RheoBoard PCB revisions and RheoBoardOTS DIY share this valve-holder design.
 
 The v1.05 PCB uses a PCA9685 for pump and valve control, a nominal 5.4 V valve rail, J19 for host button inputs, and a reset supervisor for the MPRLS pressure sensor. The [RheoBoardOTS firmware](../code/firmware/README.md) targets the DIY controller. The v1.05 PCB requires its own actuator and button handling.
 
-<img src="images/custom-pcb-block-diagram-v105.png" width="576" alt="RheoBoard block diagram showing power supplies, controller interface, sensor, pumps, valves, and buttons">
-
-[Editable v1.05 diagram (SVG)](images/custom-pcb-block-diagram-v105.svg).
+[v1.05 system diagram, schematic and board layout](RheoBoard_v1.05/README.md)
 
 - [JLCPCB order folder](RheoBoard_v1.05/Manufacturing/JLCPCB/): matching fabrication ZIP, complete assembly BOM/CPL and ordering guide; 142 positions per board (137 surface-mount parts and five through-hole connectors), pumps U8/U11 excluded.
 - [KiCad project](RheoBoard_v1.05/RheoBoard_v1.05/RheoBoard_v1.05.kicad_pro)
