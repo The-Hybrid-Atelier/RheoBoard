@@ -1,12 +1,6 @@
-# Order five RheoBoard v2 bare PCBs
+# Order RheoBoard v2 bare PCBs
 
-**For a board made from the original v2 Altium artwork**, upload [RheoBoard_v2-original-Altium-for-review.zip](RheoBoard_v2-original-Altium-for-review.zip). It contains the seven original plots and two original drill programs with standard fabrication filename extensions. Their contents match the supplied Altium exports byte for byte. The previous manufacturer's final production files are unavailable.
-
-Choose **Review Before Payment** and request manual production-file approval. Ask JLCPCB to check the copper around the four pump slots on the bottom face, copper at the board edge and the eight 3.2 mm routed openings. The round-hole program contains both plated holes and two 9 mm unplated pump bores (tool T10). The slot program contains seven plated slots. Request approval before any artwork change. [JLCPCB ordering guide](https://jlcpcb.com/help/article/how-do-i-place-an-order)
-
-Compare the manufacturer's production artwork with the [original Altium top and bottom views](../../Previews/RheoBoard_v2-Gerber.png).
-
-The [adjusted JLCPCB fabrication ZIP](RheoBoard_v2-JLCPCB-bare-board.zip) has separate plated and non-plated drill files and adjustments to copper, holes, mask and legend.
+Upload the [v2 fabrication ZIP](RheoBoard_v2-JLCPCB-bare-board.zip) to JLCPCB. It contains the nine Gerber layers and three NC drill programs exported from Altium on November 24, 2026. The [original Altium review download](RheoBoard_v2-original-Altium-for-review.zip) contains the same files. Both downloads preserve the Altium output byte for byte under fabrication filenames. [JLCPCB ordering guide](https://jlcpcb.com/help/article/how-do-i-place-an-order)
 
 ## Quote settings for five bare boards
 
@@ -23,25 +17,13 @@ The [adjusted JLCPCB fabrication ZIP](RheoBoard_v2-JLCPCB-bare-board.zip) has se
 | Confirm production file | Yes, with “Do not confirm automatically” selected |
 | PCB assembly / stencil | Off / off |
 
-The specified 0.4 mm finished thickness follows the 0.411 mm board in the v2 Altium stack and STEP model. JLCPCB reviews thin boards. [JLCPCB thickness and fabrication limits](https://jlcpcb.com/capabilities/pcb-capabilities)
+The design stack is 0.411 mm. Select **Review Before Payment** and request approval of the production files. [JLCPCB thickness and fabrication limits](https://jlcpcb.com/capabilities/pcb-capabilities)
 
-## Adjusted package preview
+## Production artwork review
 
-Compare JLCPCB’s preview with the [top and bottom views rendered from this ZIP](RheoBoard_v2-bare-board-preview.png).
+Compare the manufacturer's artwork with the [top and bottom preview](RheoBoard_v2-bare-board-preview.png). The profile has eight 3.2 mm routed openings. The drill files contain 214 plated round holes, two 9 mm unplated pump bores and seven plated slots. Four slots serve the pumps and three serve power jack J6. [Altium drill report](../NC-Drill/RheoBoard_V2.DRR)
 
-Look for one board with **eight 3.2 mm routed openings**, **two 9 mm non-plated pump holes** and **seven plated slots**. Four of the slots are for the pumps and three are for the J6 power jack. The two solid rectangles along the top and bottom edges are printed on the top silkscreen.
-
-JLCPCB’s quote detected both copper layers and a 136.04 × 88.34 mm outline. Its separate JLCDFM checker treated the two 9 mm pump bores as plated and flagged annular rings, through-hole-to-surface-pad spacing, via-to-pad spacing and silkscreen-to-hole clearance. Review those findings with the fabricator before releasing this ZIP for production.
-
-When JLCPCB sends its production files, check these features again before approving fabrication. [How to confirm the production file](https://jlcpcb.com/help/article/how-to-confirm-the-production-file)
-
-**Suggested order remark**
-
-> Five individual 0.4 mm boards. Please confirm the seven plated slots in the PTH file, the two unplated 9 mm pump bores in the NPTH file, and the eight 3.2 mm routed openings. Please check the reported annular rings, through-hole and via clearances, and silkscreen near holes against your production limits before fabrication.
-
-This upload preserves the v2 circuit and pump-terminal copper. It includes fabrication adjustments to pad shapes, four ground-via drills, perimeter copper, mask and legend. The adjacent Gerber and NC-Drill folders hold the original Altium exports in a different coordinate system. Use the upload ZIP as a complete set.
-
-Five ground vias intersect exposed top-side solder lands. Keep these mask openings as drawn. Larger via holes may remain open after ordinary tenting. [JLCPCB via covering](https://jlcpcb.com/help/article/pcb-via-covering)
+Ask JLCPCB to review the copper at the board edge and the bottom copper around all four pump slots. Each pump slot extends beyond its individual bottom pad in the supplied plot. Confirm the bores, slots and routed openings in the production files before approving fabrication. [Production-file confirmation](https://jlcpcb.com/help/article/how-to-confirm-the-production-file)
 
 ## LED orientation for hand assembly
 

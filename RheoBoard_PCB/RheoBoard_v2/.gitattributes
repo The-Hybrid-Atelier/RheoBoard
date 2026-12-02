@@ -1,0 +1,5 @@
+# Altium writes CRLF records and space-padded reports. Preserve its output verbatim.
+Altium/** -text -whitespace
+Manufacturing/Gerber/** -text -whitespace
+Manufacturing/NC-Drill/** -text -whitespace
+3D/*.step -text
